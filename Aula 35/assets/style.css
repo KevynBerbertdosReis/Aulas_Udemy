@@ -1,0 +1,21 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 600px;
+    min-height: 600px;
+    margin: 0;
+    background-color: #03334C;
+}
+
+.container {
+    width: min(90%, 600px);
+    padding: clamp(1.25rem, 6vw, 5rem);
+    background-color: #fff;
+    text-align: center;
+    border-radius: 10px;
+}
